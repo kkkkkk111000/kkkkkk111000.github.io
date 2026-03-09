@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页 - 兴趣分享</title>
+    <style>
+        /* 全局样式重置与基础设置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        /* 修改：背景改为淡粉色（柔和不刺眼，适配整体风格） */
+        body {
+            background-color: #fff5f8; /* 柔和淡粉色背景，替代原淡灰色 */
+            color: #333;
+            line-height: 1.6;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 页面标题样式 */
+        .page-title {
+            font-size: 2.5rem;
+            color: #2c3e50;
+            margin-bottom: 10px; /* 调整间距，适配下方小字说明 */
+            text-align: center;
+        }
+
+        /* 小字说明样式 */
+        .page-subnote {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 40px; /* 保持与原页面相同的下方间距 */
+            text-align: center;
+        }
+
+        /* 互动模块容器（统一摆放四个粉色按钮+内容） */
+        .modules-container {
+            width: 100%;
+            max-width: 900px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* 粉色主题互动按钮（替换原蓝色，满足需求） */
+        .module-btn {
+            padding: 14px 30px;
+            font-size: 1.1rem;
+            background-color: #ff9eb1; /* 柔和粉色按钮 */
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            text-align: left;
+            padding-left: 2rem;
+        }
+
+        .module-btn:hover {
+            background-color: #ff7a9c; /* 深一点的粉色hover效果 */
+            transform: translateY(-2px);
+        }
+
+        .module-btn:active {
+            transform: translateY(0);
+        }
+
+        /* 粉色框内容容器（默认隐藏，替换原蓝色框） */
+        .module-content {
+            width: 100%;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            display: none; /* 默认隐藏模块内容 */
+            transition: all 0.5s ease;
+            border: 2px solid #ffd6e0; /* 粉色边框，突出粉色框主题 */
+        }
+
+        /* 模块内容标题样式 */
+        .module-title {
+            font-size: 1.8rem;
+            color: #ff7a9c; /* 粉色标题，呼应主题 */
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #ffd6e0; /* 粉色分割线 */
+        }
+
+        /* 模块内容文本样式 */
+        .module-desc {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        /* 图片样式（自适应，不超出容器） */
+        .module-img {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面标题 -->
+    <h1 class="page-title">曹语桐的个人主页</h1>
+    
+    <!-- 小字说明：简介为ai生成 -->
+    <p class="page-subnote">简介为ai生成</p>
+
+    <!-- 四个互动模块容器 -->
+    <div class="modules-container">
+        <!-- 模块1：最喜欢的手游 - 光遇 -->
+        <button class="module-btn" id="btnGame">1. 点击查看我最喜欢的手游</button>
+        <div class="module-content" id="contentGame">
+            <h2 class="module-title">最喜欢的手游：光遇</h2>
+            <p class="module-desc">
+                光遇是一款充满治愈感的冒险手游，在游戏里可以和小伙伴一起在云海中翱翔，
+                探索各个美丽的地图，收集蜡烛，解锁各种好看的装扮，每次游玩都能感受到满满的温暖和宁静。
+            </p>
+            <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/c9f960bd82744ead8fafaa8729096684.jpg~tplv-a9rns2rl98-image.png?lk3s=8e244e95&rcl=202601191508283262605B83746FFDF9A7&rrcfp=dafada99&x-expires=2085030508&x-signature=RTPQMJrgked0o%2Bzi%2F%2BzGEFfo27w%3D" 
+                 alt="光遇游戏截图" class="module-img">
+        </div>
+
+        <!-- 模块2：兴趣爱好 - 做手帐 -->
+        <button class="module-btn" id="btnHobby">2. 点击查看我的兴趣爱好</button>
+        <div class="module-content" id="contentHobby">
+            <h2 class="module-title">兴趣爱好：做手帐</h2>
+            <p class="module-desc">
+                我超爱做手帐，这是一种能记录生活点滴的美好方式。会收集各种好看的胶带、贴纸、便签，
+                把每天的心情、有趣的小事、旅行的见闻都整理在手帐本里，看着一本本满满的手帐，会有满满的成就感。
+            </p>
+            <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/8ad52da85adc48a39396e88e9860091b.jpg~tplv-a9rns2rl98-image.png?lk3s=8e244e95&rcl=202601191508283262605B83746FFDF9A7&rrcfp=dafada99&x-expires=2085030508&x-signature=M7akLKgK1B7ks2wLkt1SXkIHEFY%3D" 
+                 alt="手帐作品展示" class="module-img">
+        </div>
+
+        <!-- 模块3：修改：「我最喜欢的电视剧」改为「我最喜欢的剧」（按钮+标题同步修改） -->
+        <button class="module-btn" id="btnDrama">3. 点击查看我最喜欢的剧</button>
+        <div class="module-content" id="contentDrama">
+            <h2 class="module-title">最喜欢的剧：神探夏洛克</h2>
+            <p class="module-desc">
+                《神探夏洛克》是一部超精彩的英剧，将经典的福尔摩斯探案故事搬到了现代伦敦，
+                卷福饰演的夏洛克智商超群、性格鲜明，和华生的搭档默契十足，每一个案件的推理过程都让人直呼过瘾。
+            </p>
+            <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/f1c95cf2a7ed4e6bba4cd9deb63ca0b9.jpg~tplv-a9rns2rl98-image.png?lk3s=8e244e95&rcl=202601191508283262605B83746FFDF9A7&rrcfp=dafada99&x-expires=2085030508&x-signature=gLyRzlAyjg2FQ6qfq91pIaIbLmM%3D" 
+                 alt="神探夏洛克剧照" class="module-img">
+        </div>
+
+        <!-- 模块4：最喜欢的动物 - 黑猫 -->
+        <button class="module-btn" id="btnAnimal">4. 点击查看我最喜欢的动物</button>
+        <div class="module-content" id="contentAnimal">
+            <h2 class="module-title">最喜欢的动物：黑猫</h2>
+            <p class="module-desc">
+                我最喜欢的动物是黑猫，它们浑身乌黑的毛发像绸缎一样有光泽，眼睛明亮又有神，
+                给人一种神秘又优雅的感觉。黑猫性格大多温顺粘人，是非常可爱的陪伴型宠物，让人一眼就爱上。
+            </p>
+            <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/18f33036311c4ab0a590f3b785da7a36.jpg~tplv-a9rns2rl98-image.png?lk3s=8e244e95&rcl=202601191508283262605B83746FFDF9A7&rrcfp=dafada99&x-expires=2085030508&x-signature=7SALhY8xOVU%2FNQLlGTzc%2BMHwJ%2BI%3D" 
+                 alt="可爱黑猫" class="module-img">
+        </div>
+    </div>
+
+    <script>
+        // 1. 定义工具函数：实现单个模块的展开/收起切换（复用逻辑，避免冗余）
+        function toggleModule(btn, content) {
+            // 判断模块内容当前是否隐藏
+            if (content.style.display === 'none' || content.style.display === '') {
+                // 展开：显示内容，修改按钮文字
+                content.style.display = 'block';
+                btn.textContent = btn.textContent.replace("点击查看", "点击收起");
+            } else {
+                // 收起：隐藏内容，恢复按钮文字
+                content.style.display = 'none';
+                btn.textContent = btn.textContent.replace("点击收起", "点击查看");
+            }
+        }
+
+        // 2. 获取所有DOM元素（四个按钮+四个内容容器）
+        const btnGame = document.getElementById('btnGame');
+        const contentGame = document.getElementById('contentGame');
+        const btnHobby = document.getElementById('btnHobby');
+        const contentHobby = document.getElementById('contentHobby');
+        const btnDrama = document.getElementById('btnDrama');
+        const contentDrama = document.getElementById('contentDrama');
+        const btnAnimal = document.getElementById('btnAnimal');
+        const contentAnimal = document.getElementById('contentAnimal');
+
+        // 3. 为每个按钮添加点击事件，绑定切换逻辑
+        btnGame.addEventListener('click', () => toggleModule(btnGame, contentGame));
+        btnHobby.addEventListener('click', () => toggleModule(btnHobby, contentHobby));
+        btnDrama.addEventListener('click', () => toggleModule(btnDrama, contentDrama));
+        btnAnimal.addEventListener('click', () => toggleModule(btnAnimal, contentAnimal));
+    </script>
+</body>
+</html>
